@@ -33,6 +33,8 @@ gitlab.com/gitlab-org/api/client-go/v3 v3.58.0 h1:RQU8PBFhzZdvWHNV1ltwgOyCsu6jol
 gitlab.com/gitlab-org/api/client-go/v3 v3.58.0/go.mod h1:8cuzgeUJzkVvaRvw57iZ8foGmL5q8GZXi4lHTiF5edY=
 gitlab.com/gitlab-org/api/client-go/v3 v3.65.0 h1:Zv/DEdz/IXoex1Ki7CH+rJU6vFSQXOPxgXMNNTuJMzk=
 gitlab.com/gitlab-org/api/client-go/v3 v3.65.0/go.mod h1:JRH0Gln7L+cJ1yXdSTRKBKgdFUskvCog3Q5EpJBvh78=
+gitlab.com/gitlab-org/api/client-go/v3 v3.73.0 h1:agVIqf8mA+Q+8542qHK92TqjTXF6nPpmdlXbGbCR1JU=
+gitlab.com/gitlab-org/api/client-go/v3 v3.73.0/go.mod h1:JRH0Gln7L+cJ1yXdSTRKBKgdFUskvCog3Q5EpJBvh78=
 go.yaml.in/yaml/v3 v3.0.5 h1:N6y/pJk8buWs9NY5ERU2HSMfm+IuD/OtfdAnq6kESPw=
 go.yaml.in/yaml/v3 v3.0.5/go.mod h1:HVTZu1O7/Vkt2N+BFy8Zza+lnLsABggaTM2ZpNIGuKg=
 golang.org/x/oauth2 v0.36.0 h1:peZ/1z27fi9hUOFCAZaHyrpWG5lwe0RJEEEeH0ThlIs=
